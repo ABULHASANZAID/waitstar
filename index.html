@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WAIT STARS - Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="WhatsApp Image 2025-09-20 at 19.33.22_d237c334.jpg" alt="WAIT STARS Logo" class="logo-img">
+                    <h1>WAIT STARS</h1>
+                </div>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link active">Home</a></li>
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#higher-study" class="nav-link">Higher Study</a></li>
+                        <li><a href="#illumini" class="nav-link">Illumine</a></li>
+                        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                        <li><a href="#videos" class="nav-link">Videos</a></li>
+                        <li><a href="#donate" class="nav-link">Donate</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-slideshow">
+            <div class="slide active">
+                <video autoplay muted loop class="hero-video" playsinline>
+                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.webm" type="video/webm">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="slide-overlay"></div>
+            </div>
+            <div class="slide">
+                <video autoplay muted loop class="hero-video" playsinline>
+                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4" type="video/mp4">
+                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.webm" type="video/webm">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="slide-overlay"></div>
+            </div>
+            <div class="slide">
+                <video autoplay muted loop class="hero-video" playsinline>
+                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4">
+                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.webm" type="video/webm">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="slide-overlay"></div>
+            </div>
+        </div>
+        <div class="hero-slideshow-controls">
+            <button class="slide-btn prev" onclick="changeSlide(-1)">‹</button>
+            <button class="slide-btn next" onclick="changeSlide(1)">›</button>
+        </div>
+        <div class="hero-slideshow-indicators">
+            <span class="indicator active" onclick="currentSlide(1)"></span>
+            <span class="indicator" onclick="currentSlide(2)"></span>
+            <span class="indicator" onclick="currentSlide(3)"></span>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h2>Welcome to WAIT STARS</h2>
+                <p>Empowering dreams and creating stars through dedication and passion</p>
+                <button class="cta-button" onclick="scrollToSection('about')">Learn More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About WAIT STARS</h2>
+                <p>Discover our mission and vision</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>WAIT STARS is a non-profit organization dedicated to empowering individuals to reach their full potential. We believe that everyone has the ability to shine like a star when given the right opportunities and support.</p>
+                    <p>Our mission is to provide resources, mentorship, and a supportive community that helps people overcome challenges and achieve their dreams. Through various programs and initiatives, we work to create positive change in our community.</p>
+                    <p>Support WAIT
+Money is NOT the only thing that you need to support for social awareness and to make a positive impact. To know more ways of supporting WAIT</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h3>1000+</h3>
+                            <p>People Helped</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>250+</h3>
+                            <p>Programs</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>15+</h3>
+                            <p>Years of Service</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk7bbPV5UMtM8MJMsmNX-Gk3idnci662ikNw&s" alt="WAIT STARS Team" class="about-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Higher Study Section -->
+    <section id="higher-study" class="higher-study">
+        <div class="container">
+            <div class="section-header">
+                <h2>Higher Study Programs</h2>
+                <p>Advancing education and career opportunities</p>
+            </div>
+            <div class="study-content">
+                <div class="study-info">
+                    <h3>Scholarship & Fellowship Programs</h3>
+                    <p>We provide comprehensive support for students pursuing higher education. Our programs include scholarship opportunities, mentorship, and career guidance to help students achieve their academic and professional goals.</p>
+                    <div class="study-features">
+                        <div class="feature-item">
+                            <h4>Scholarship Support</h4>
+                            <p>Financial assistance for tuition and living expenses</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Career Guidance</h4>
+                            <p>Professional mentorship and career counseling</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Research Opportunities</h4>
+                            <p>Access to research programs and internships</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="study-stats">
+                    <div class="stat-item">
+                        <h3>200+</h3>
+                        <p>Students Supported</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>15+</h3>
+                        <p>Partner Universities</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>85%</h3>
+                        <p>Success Rate</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Illumine Section -->
+    <section id="illumine" class="illumine">
+        <div class="container">
+            <div class="section-header">
+                <h2>Illumine Initiative</h2>
+                <p>Illuminating minds through knowledge and innovation</p>
+            </div>
+            <div class="illumini-content">
+                <div class="illumini-info">
+                    <h3>Our Innovation Hub</h3>
+                    <p>The Illumine Initiative is our flagship program designed to foster innovation, creativity, and leadership among young minds. We provide a platform for students to explore new ideas, develop projects, and make a positive impact in their communities.</p>
+                    <div class="illumine-features">
+                        <div class="feature-item">
+                            <h4>Innovation Labs</h4>
+                            <p>State-of-the-art facilities for research and development</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Leadership Training</h4>
+                            <p>Comprehensive programs to develop leadership skills</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Project Incubation</h4>
+                            <p>Support for turning ideas into viable projects</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="illumine-stats">
+                    <div class="stat-item">
+                        <h3>50+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>300+</h3>
+                        <p>Young Innovators</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>25+</h3>
+                        <p>Awards Won</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Photo Gallery</h2>
+                <p>Capturing moments of hope and success</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="Gemini_Generated_Image_gdlj9gdlj9gdlj9.png"></div>
+                    <div class="gallery-overlay">
+                        <h4>Community Outreach</h4>
+                        <p>Helping families in need</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img placeholder education-program"></div>
+                    <div class="gallery-overlay">
+                        <h4>Education Program</h4>
+                        <p>Empowering young minds</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img placeholder success-stories"></div>
+                    <div class="gallery-overlay">
+                        <h4>Success Stories</h4>
+                        <p>Celebrating achievements</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img placeholder team-building"></div>
+                    <div class="gallery-overlay">
+                        <h4>Team Building</h4>
+                        <p>Strengthening our community</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img placeholder volunteer-work"></div>
+                    <div class="gallery-overlay">
+                        <h4>Volunteer Work</h4>
+                        <p>Making a difference together</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img placeholder future-leaders"></div>
+                    <div class="gallery-overlay">
+                        <h4>Future Leaders</h4>
+                        <p>Inspiring the next generation</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Videos Section -->
+    <section id="videos" class="videos">
+        <div class="container">
+            <div class="section-header">
+                <h2>Video Gallery</h2>
+                <p>Watch our impact stories</p>
+            </div>
+            <div class="video-grid">
+                <div class="video-item">
+                    <div class="video-placeholder">
+                        <div class="video-icon">▶</div>
+                        <h4>Our Mission</h4>
+                        <p>Learn about our vision and goals</p>
+                    </div>
+                </div>
+                <div class="video-item">
+                    <div class="video-placeholder">
+                        <div class="video-icon">▶</div>
+                        <h4>Success Stories</h4>
+                        <p>Real people, real impact</p>
+                    </div>
+                </div>
+                <div class="video-item">
+                    <div class="video-placeholder">
+                        <div class="video-icon">▶</div>
+                        <h4>Behind the Scenes</h4>
+                        <p>See how we make a difference</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Section -->
+    <section id="donate" class="donate">
+        <div class="container">
+            <div class="section-header">
+                <h2>Support Our Cause</h2>
+                <p>Your donation helps us create more stars</p>
+            </div>
+            <div class="donation-content">
+                <div class="donation-info">
+                    <h3>Make a Difference Today</h3>
+                    <p>Your contribution, no matter the size, helps us continue our mission to empower individuals and create positive change in our community.</p>
+                    <div class="impact-list">
+                        <div class="impact-item">
+                            <strong>$25</strong> - Provides school supplies for one child
+                        </div>
+                        <div class="impact-item">
+                            <strong>$50</strong> - Funds a mentorship session
+                        </div>
+                        <div class="impact-item">
+                            <strong>$100</strong> - Supports a family in need
+                        </div>
+                    </div>
+                </div>
+                <div class="donation-form">
+                    <form id="donationForm">
+                        <div class="form-group">
+                            <label for="amount">Donation Amount</label>
+                            <div class="amount-buttons">
+                                <button type="button" class="amount-btn" data-amount="25">$25</button>
+                                <button type="button" class="amount-btn" data-amount="50">$50</button>
+                                <button type="button" class="amount-btn" data-amount="100">$100</button>
+                                <button type="button" class="amount-btn" data-amount="250">$250</button>
+                            </div>
+                            <input type="number" id="customAmount" placeholder="Custom amount" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message (Optional)</label>
+                            <textarea id="message" class="form-input" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="donate-button">Donate Now</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact Us</h2>
+                <p>Get in touch with WAIT STARS</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4>Address</h4>
+                        <p>E-27 SEWAK PARK<br>DWARKA MOR , UTTAM NAGAR NEW DELHI - 110059</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Phone</h4>
+                        <p>+91-9968014645</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Email</h4>
+                        <p>info@waitstars.org</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Office Hours</h4>
+                        <p>Monday - Friday: 12:00 AM - 9:00 PM<br>Saturday: 11:00 AM - 4:00 PM</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="contactName">Name</label>
+                            <input type="text" id="contactName" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Email</label>
+                            <input type="email" id="contactEmail" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Message</label>
+                            <textarea id="contactMessage" class="form-input" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="contact-button">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="WhatsApp Image 2025-09-20 at 19.33.22_d237c334.jpg" alt="WAIT STARS Logo" class="footer-logo-img">
+                        <h3>WAIT STARS</h3>
+                    </div>
+                    <p>Empowering individuals to reach their full potential and shine like stars.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">YouTube</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#higher-study">Higher Study</a></li>
+                        <li><a href="#illumini">Illumine</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#videos">Videos</a></li>
+                        <li><a href="#donate">Donate</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Programs</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Education</a></li>
+                        <li><a href="#">Mentorship</a></li>
+                        <li><a href="#">Community Outreach</a></li>
+                        <li><a href="#">Youth Development</a></li>
+                        <li><a href="#">Family Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to our newsletter for updates and news.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email" class="newsletter-input">
+                        <button type="submit" class="newsletter-button">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 WAIT STARS. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
